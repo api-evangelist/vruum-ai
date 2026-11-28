@@ -1,4 +1,4 @@
-# vruum-ai
+# Vruum
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,142 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-vruum-ai is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://vruum.ai/
+Vruum provides AI‑powered sales and marketing agents that help B2B revenue teams automate outreach, manage pipelines, and close deals. The platform offers a unified engine where marketing, sales, and customer success collaborate, generating drafts for emails, LinkedIn messages, and follow‑ups, and allowing teams to approve or edit AI‑suggested actions before they are sent. Vruum’s solution includes a free 30‑day trial, pricing plans for teams, and integrations that streamline revenue operations across the entire customer journey.
+
+**Areas:** Company · AI · Sales · Marketing · B2B · Revenue
+
+## Vruum on APIs.io
+
+Everything profiled for Vruum is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/vruum-ai/](https://apis.io/providers/vruum-ai/)** — or go straight to one of the APIs or properties below.
+
+### APIs (9)
+
+- [Vruum Analytics API](https://apis.io/apis/vruum-ai/vruum-ai-analytics-api/) — The analytics API from Vruum, for analytics.
+- [Vruum Deals API](https://apis.io/apis/vruum-ai/vruum-ai-deals-api/) — The deals API from Vruum, for deals.
+- [Vruum Facade API](https://apis.io/apis/vruum-ai/vruum-ai-facade-api/) — The facade API from Vruum, for facade.
+- [Vruum Intelligence API](https://apis.io/apis/vruum-ai/vruum-ai-intelligence-api/) — The intelligence API from Vruum, for intelligence.
+- [Vruum Marketing API](https://apis.io/apis/vruum-ai/vruum-ai-marketing-api/) — The marketing API from Vruum, for marketing.
+- [Vruum Network API](https://apis.io/apis/vruum-ai/vruum-ai-network-api/) — The network API from Vruum, for network.
+- [Vruum Outreach API](https://apis.io/apis/vruum-ai/vruum-ai-outreach-api/) — The outreach API from Vruum, for outreach.
+- [Vruum People API](https://apis.io/apis/vruum-ai/vruum-ai-people-api/) — The people API from Vruum, for people.
+- [Vruum Tasks API](https://apis.io/apis/vruum-ai/vruum-ai-tasks-api/) — The tasks API from Vruum, for tasks.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Vruum Agentic Access](https://apis.io/agentic-access/vruum-ai/vruum-ai-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [BriefingResponse](https://apis.io/schemas/vruum-ai/vruum-ai-briefing-response/)
+- [ContentWriterRequest](https://apis.io/schemas/vruum-ai/vruum-ai-content-writer-request/)
+- [FacadeFetchRequest](https://apis.io/schemas/vruum-ai/vruum-ai-facade-fetch-request/)
+- [FacadeSearchRequest](https://apis.io/schemas/vruum-ai/vruum-ai-facade-search-request/)
+- [GetRevenueRequest](https://apis.io/schemas/vruum-ai/vruum-ai-get-revenue-request/)
+- [ManageOutreachRequest](https://apis.io/schemas/vruum-ai/vruum-ai-manage-outreach-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Vruum Ai Context](https://apis.io/jsonld/vruum-ai/vruum-ai-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Vruum API Rules](https://apis.io/rules/vruum-ai/vruum-ai-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Vruum Authentication](https://apis.io/security/vruum-ai/vruum-ai-authentication/)
+- [Vruum Domain Security](https://apis.io/security/vruum-ai/vruum-ai-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Vruum Plans Pricing](https://apis.io/plans/vruum-ai/vruum-ai-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://vruum.ai/)
+- [Documentation](https://vruum.ai/docs)
+- [Getting started](https://vruum.ai/docs/getting-started)
+- [API reference](https://vruum.ai/docs/api)
+- [Pricing](https://vruum.ai/pricing)
+- [Sign up](https://vruum.ai/auth/sign-up?plan=validation&period=month)
+- [Support](https://vruum.ai/faq)
+- [Terms of service](https://vruum.ai/terms)
+- [Privacy policy](https://vruum.ai/privacy)
+
+## API Evangelist rating
+
+**Kin Score 58.4** — strong · rubric 0.30.0 · scored 2026-11-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 68.6 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 61.2 |
+| Access clarity | 59.1 |
+
+**Agent readiness 63.2** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 17.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/vruum-ai/](https://apis.io/providers/vruum-ai/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Vruum: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/vruum-ai/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
